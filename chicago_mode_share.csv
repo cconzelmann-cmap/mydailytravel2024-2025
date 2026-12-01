@@ -1,0 +1,8 @@
+mode,county,share
+SOV,Chicago,0.270676782
+HOV,Chicago,0.298449228
+transit,Chicago,0.126577205
+walk,Chicago,0.236301892
+schoolbus,Chicago,0.003162972
+bike,Chicago,0.029124775
+other,Chicago,0.035707146
